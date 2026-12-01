@@ -14,7 +14,7 @@
 
 ### A. Setup Mode
 
-1. **Physical Placement:** Mount the ESP32-S3 camera on a tripod facing the chipping field.
+1. **Physical Placement:** Mount the ESP32-S3 camera on a tripod facing the chipping field, centered on the target.
 2. **UI Initialization:** Select **Setup** mode on the touch display to start the live camera stream.
 3. **Target Calibration:**
 * Aim the camera toward the target on the field.
@@ -35,9 +35,9 @@
 Loop:
   ├── Capture current still image / frame
   ├── Detect if a new golf ball has landed
-  ├── Calculate score for the new ball based on landing position
-  ├── Add ball score to running total
-  ├── Update touch display UI
+      ├── Calculate score for the new ball based on landing position
+      ├── Add ball score to running total
+      ├── Update touch display UI
   └── Sleep for [TBD] ms to conserve resources
 
 ```
@@ -59,3 +59,10 @@ Loop:
 
 * Support for multiple players
 * Support for multiple targets across the field
+
+## Overall Req
+
+* Self contained
+  * AI local, not in cloud
+  * Battery
+  * Display
