@@ -1,6 +1,8 @@
-# ESP32-S3 AI Golf Camera: Coding Requirements
-
-<img src="images/Target and Balls.png" alt="Golf Target and Balls" style="width:400px;"/>
+# ESP32-S3 AI Golf Camera: Software Requirements
+<h1 style="text-align:center;">*** DRAFT ***</h1>
+<p align="center">
+  <img src="images/Target and Balls.png" alt="Golf Target and Balls" style="width:400px;"/>
+</p>
 
 ## 1. Project Overview
 

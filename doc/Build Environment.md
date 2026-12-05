@@ -1,11 +1,6 @@
 
-# Example Code
-
-This example uses the Waveshare ESP32-S3-CAM-OVxxxx camera sample code from their GitHub repository:
-
-- [Waveshare CameraWebServer Example](https://github.com/waveshareteam/ESP32-S3-CAM-OVxxxx/tree/main/examples/Arduino-v3.2.0/examples/02_CameraWebServer)
-
 # Build Environment
+<h1 style="text-align:center;">*** DRAFT ***</h1>
 
 ## Visual Studio Code (VS Code)
 
@@ -72,3 +67,10 @@ To open it:
    - **Mac:** `Cmd+Shift+P`
 2. Type `Browser: Open Integrated Browser`.
 3. Select the command and enter the camera's IP address in the browser's address bar.
+
+# Example Code
+
+Initially written for the Waveshare ESP32-S3-CAM-OVxxxx camera sample code from their GitHub repository:
+
+- [Waveshare CameraWebServer Example](https://github.com/waveshareteam/ESP32-S3-CAM-OVxxxx/tree/main/examples/Arduino-v3.2.0/examples/02_CameraWebServer)
+
